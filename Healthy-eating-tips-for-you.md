@@ -10,7 +10,7 @@ Skipping breakfast is quite common in today's generation because people think th
 
 Choose your medication carefully
 
-We are blessed with a number of medicines for each and every problem we have today. The good thing is that we have the opportunity to choose between them. For example, if you are willing to consume an allopathic medicine for pain relief, you might be happy with this solution you get in the short term, but if you are looking for a long-term solution, you should look for Ayurveda medicines or alternative healthy choices such as [https://intrinsichemp.com/cbd-600-isolate-gummies](hemp gummies for pain). The choice will be yours, and the option to choose will have an impact on your life.
+We are blessed with a number of medicines for each and every problem we have today. The good thing is that we have the opportunity to choose between them. For example, if you are willing to consume an allopathic medicine for pain relief, you might be happy with this solution you get in the short term, but if you are looking for a long-term solution, you should look for Ayurveda medicines or alternative healthy choices such as [hemp gummies for pain](https://intrinsichemp.com/cbd-600-isolate-gummies/). The choice will be yours, and the option to choose will have an impact on your life.
 
 Try to be at a healthy weight
 
